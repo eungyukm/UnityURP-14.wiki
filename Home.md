@@ -5,3 +5,4 @@
 03. 공간 변환
 04. Fragment Function
 05. Alphatest Shader
+06. Transparent Shader
